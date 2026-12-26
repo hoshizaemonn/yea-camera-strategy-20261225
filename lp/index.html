@@ -243,7 +243,7 @@ footer{background:#091d31;color:#8fa6bd;font-size:12.5px;text-align:center;paddi
   .badge.b2{right:-6px;bottom:6%}
   .price{grid-template-columns:1fr;padding:18px 18px}
   .price .sub{border-left:0;border-top:2px dashed var(--line);padding:10px 0 0}
-  .price .sub .m{display:inline}
+  .price .sub .m{display:inline-block;margin-left:8px}
   .fv-btns .btn{flex:1 1 100%}
   .trust ul{grid-template-columns:repeat(2,1fr)}
   .trust li{border-left:0;border-top:1px solid rgba(255,255,255,.14);padding:20px 8px}
@@ -270,6 +270,7 @@ footer{background:#091d31;color:#8fa6bd;font-size:12.5px;text-align:center;paddi
   footer{padding-bottom:96px}
 }
 @media (max-width:380px){.fv-area{font-size:13px;padding:5px 12px;gap:6px}}
+@media (max-width:430px){.price .sub .m{display:block;margin-left:0}}
 </style>
 </head>
 <body>
@@ -530,7 +531,7 @@ footer{background:#091d31;color:#8fa6bd;font-size:12.5px;text-align:center;paddi
         <tr><th>設立</th><td>2020年4月</td></tr>
         <tr><th>事業</th><td>防犯カメラ／電気工事／太陽光発電</td></tr>
         <tr><th>許可</th><td>電気工事業・管工事業（福岡県知事許可）</td></tr>
-        <tr><th>資格者</th><td><span class="nw">第一種電気工事士 1名</span>／<span class="nw">第二種電気工事士 4名</span>／<span class="nw">防犯設備士 1名</span>／<span class="nw">給水装置工事主任技術者 1名</span></td></tr>
+        <tr><th>資格者</th><td><span class="nw">第一種電気工事士 1名／</span><span class="nw">第二種電気工事士 4名／</span><span class="nw">防犯設備士 1名／</span><span class="nw">給水装置工事主任技術者 1名</span></td></tr>
       </table>
     </div>
   </div>
